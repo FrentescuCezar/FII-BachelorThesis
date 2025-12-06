@@ -124,8 +124,8 @@ _PostgreSQL_ [PostgreSQL official website](https://www.postgresql.org/ ) <br />
 
 ## Acknowledgements
 
-- Bytex for organizing the "Java in the world of microservices" training (Trainers: Alexandru Cretu, Cristian Danila)
+- Bytex for organizing the "Java in the world of microservices" training (Trainers: Alexandru Cretu, Cristian Danila).
 - Justin Pinkney for the art generation model.
-- Automatic1111 for the Stable Diffusion API
-- PlexPt for the ChatGPT connections
+- Automatic1111 for the Stable Diffusion API.
+- PlexPt for the ChatGPT connections.
 - Okta for providing user authentication and management.
